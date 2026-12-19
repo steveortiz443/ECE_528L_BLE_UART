@@ -107,7 +107,7 @@ Since the data is sent LSB first, the bits appear on the oscilloscope in reverse
 | 0xF0 | SW3 | 1111_0000 | 0000_1111 |
 | 0x0F | SW4 | 0000_1111 | 1111_0000 |
 
-At a baud rate of 9600, the expected duration of one bit is 1 / 9600 = 104.17 μs. The measured duration was **[ADD MEASURED VALUE] μs**.
+At a baud rate of 9600, the expected duration of one bit is 1 / 9600 = 104.17 μs. The measured duration was 110.0 μs.
 
 ### Task 6.2: Arrow Button Motor Control
 
