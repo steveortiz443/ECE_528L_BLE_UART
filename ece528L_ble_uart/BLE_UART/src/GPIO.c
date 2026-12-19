@@ -197,18 +197,35 @@ void LED_Controller(uint8_t button_status, uint8_t switch_status)
         case 0x00:
         {
             LED_Pattern_1(button_status);
+            break;
         }
-        break;
 
         case 0x01:
         {
             LED_Pattern_2();
+            break;
         }
-        break;
 
+        case 0x02:
+        {
+            LED_Pattern_2();
+            break;
+        }
+
+        case 0x04:
+        {
+            LED_Pattern_2();
+            break;
+        }
+
+        case 0x08:
+        {
+            LED_Pattern_2();
+            break;
+        }
         default:
         {
-            LED_Pattern_1(button_status);
+            LED_Pattern_2();
         }
     }
 }
